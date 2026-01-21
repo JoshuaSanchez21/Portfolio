@@ -1,0 +1,32 @@
+.footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #161616;
+  height: 200px;
+  padding-bottom: 10px;
+  color: #e0e0e0;
+}
+
+.footer__text {
+  margin-top: 25px;
+}
+.footer__links {
+  margin-top: 25px;
+  column-gap: 50px;
+  display: flex;
+}
+
+.footer__link {
+  text-decoration: none;
+  color: #e0e0e0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  row-gap: 8px;
+}
+
+.footer__image {
+  width: 80px;
+}

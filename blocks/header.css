@@ -1,0 +1,31 @@
+.header {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  background-color: #fff;
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)),
+    url(../images/header-background1.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 100vh;
+  margin-bottom: 0;
+}
+
+.header__text {
+  margin-left: 90px;
+  margin-top: 95px;
+}
+
+.header__title {
+  font-weight: 800;
+  font-size: 58px;
+  color: #2a7b88;
+  margin: 0;
+  line-height: 80px;
+}
+.header__description {
+  color: #e0e0e0;
+  margin: 0;
+  font-size: 25px;
+}

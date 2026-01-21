@@ -1,0 +1,39 @@
+.contact {
+  display: flex;
+  flex-direction: column;
+  row-gap: 120px;
+  padding-bottom: 130px;
+}
+
+.contact__header {
+  color: #2a7b88;
+  align-self: center;
+}
+
+.contact__text {
+  margin-left: 50px;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+}
+.contact__link {
+  text-align: center;
+  display: inline-block;
+  color: #262626;
+  font-weight: bold;
+  text-decoration: none;
+  border: solid 2px #2a7b88;
+  width: 300px;
+  margin-top: 15px;
+  padding: 15px;
+}
+
+.contact__link:hover {
+  color: #2a7b88;
+  background-color: #262626;
+  border: solid 2px #262626;
+}
+
+.contact__cv {
+  margin-top: 80px;
+}
